@@ -1,92 +1,146 @@
-<p align="center">
-  <img src="assets/og-1200x630.png" alt="玥玥 · 凉亭" width="100%">
-</p>
+<div align="center">
 
-<h1 align="center">玥玥 · Yueyue Companion — 官方下载</h1>
+<img src="assets/og-1200x630.png" alt="玥玥 · 心灵同行者" width="760">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/version-0.3.0--beta.10-E0A63C?style=flat-square" alt="0.3.0-beta.10">
-  <img src="https://img.shields.io/badge/platform-Windows-23211E?style=flat-square" alt="Windows">
-  <img src="https://img.shields.io/badge/engine-Electron%20%2B%20Live2D-23211E?style=flat-square" alt="Electron + Live2D">
-</p>
+# 玥玥 · 心灵同行者
 
-<p align="center">
-  <b>不催你变好，不替你总结，只是在你旁边坐着。</b><br>
-  A local-first Windows desktop AI companion — the pavilion philosophy.
-</p>
+**不是助手，是坐在你旁边的那个人。**
 
-<p align="center">
-  <a href="https://magnificent-gaufre-629323.netlify.app/"><b>宣传页（实机图/规格/路线图）</b></a> ·
-  <a href="https://magnificent-gaufre-629323.netlify.app/support.html"><b>打赏页</b></a> ·
-  <a href="https://github.com/zhumo-jiabing/yueyue-companion-yueyuetongxingzhe"><b>开源外围引擎（AGPL-3.0）</b></a> ·
-  QQ 群 <b>1002686604</b>（404号玥玥小窝）
-</p>
+[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-0.3.0--beta.13-E0A63C?style=flat-square)](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
+[![平台](https://img.shields.io/badge/Windows-10%2F11%20x64-4a4a55?style=flat-square)](#)
+[![价格](https://img.shields.io/badge/%E5%85%8D%E8%B4%B9-%E6%B2%A1%E6%9C%89%E4%BB%98%E8%B4%B9%E7%89%88-7BC47F?style=flat-square)](#)
+
+</div>
 
 ---
 
-## ⬇ 直接下载（Windows 64 位）
+## 👇 只想下载？三步，不用注册、不用登录
 
-**主程序安装包：** [Yueyue-Setup-0.3.0-beta.10.exe](https://github.com/zhumo-jiabing/yueyue-download/releases/latest/download/Yueyue-Setup-0.3.0-beta.10.exe)  
-**大小：** 248,723,691 B  
-**SHA-256：** `4A05811A336E02C5DF6A6FD1A9AE38F0DBCDB8D6BAF5B17420AC0C0E81170395`  
-**安装说明：** [INSTALL-beta10.txt](https://github.com/zhumo-jiabing/yueyue-download/releases/latest/download/INSTALL-beta10.txt)
+### 第 1 步 · 点这个按钮
 
-三步安装：①双击安装包；②SmartScreen 选「更多信息 → 仍要运行」（未签名）；③打开「玥玥」，第一次跟着五步走。
+<div align="center">
 
-## 软件介绍
+### [⬇️ 下载最新版（Windows）](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
 
-玥玥是一个**住在 Windows 电脑里的 AI 同行者**：双脑对话（思考脑定调、说话嘴流式）、本地记忆（IndexedDB 白盒分层）、本地 TTS 语音、透明 Q版桌宠与立绘视频情绪层，外加一个不惩罚失败的小游戏「守夜」。
-对话与记忆**默认存在本机**；发消息时本轮对话与少量记忆会发送给你自己配置的模型服务商，整库不上传；她不是伴侣、不是心理治疗师、不是情感垃圾桶，也不假装真人。
+</div>
 
-| 能力 | 一句话 |
-|---|---|
-| 双脑对话 | 思考脑定调、说话嘴流式；反傲慢铁律：不分析你、不替你总结、不说「会好的」 |
-| 本地记忆 | 她记得你们说过什么；排序与注入上限白盒可查，整库永不出本机 |
-| 本地语音 | Qwen3-TTS / GPT-SoVITS / IndexTTS / Kokoro 多引擎，语音包另装 |
-| 会动的她 | 透明 Q版桌宠 + 立绘视频情绪层，会看你会眨眼 |
-| 守夜 · 塔防 | 摆灯守主灯；灭就灭了，她还在这儿；没有排行榜/抽卡/「再来一次」 |
-| 凉亭哲学 | 允许无聊、允许沉默、允许不说；存在本身就是最大的意义 |
+### 第 2 步 · 在打开的页面里，找到最下面的 **Assets**，点那个 **`.exe`** 文件
 
-<p align="center">
-  <img src="assets/r197-main-chat.png" alt="玥玥主窗实机：对话与立绘" width="70%">
-</p>
-<p align="center">
-  <img src="assets/night-guide.png" alt="守夜 · 开局引导" width="46%">
-  <img src="assets/night-choice.png" alt="守夜 · 波间抉择" width="46%">
-</p>
+一共三个文件，**只下第一个就够了**：
 
-更多实机截图（记忆窗 / 桌宠 / 守夜结算）见[宣传页](https://magnificent-gaufre-629323.netlify.app/)。
-
-完整隐私政策与用户协议在应用内首次启动展示。
-
-## 下载（Windows · 0.3.0-beta.10）
-
-| 件 | 链接 | 校验 |
+| 文件名 | 是什么 | 要不要下 |
 |---|---|---|
-| 主程序安装包 | [Yueyue-Setup-0.3.0-beta.10.exe](https://github.com/zhumo-jiabing/yueyue-download/releases/download/v0.3.0-beta.10/Yueyue-Setup-0.3.0-beta.10.exe) | 248,723,691 B · sha256 前16 `4A05811A336E02C5` |
-| 发布页 / 更新日志 | [v0.3.0-beta.10](https://github.com/zhumo-jiabing/yueyue-download/releases/tag/v0.3.0-beta.10) | 公开直链，无需登录 |
-| 语音包（让她出声） | QQ 群文件 / 网盘（见群公告） | GPU 1.7B 约 6 GB；超 GitHub 单附件 2 GB 上限故不挂 GitHub |
+| **`Yueyue-Setup-0.3.0-beta.13.exe`**（242 MB） | 安装包本体 | ✅ **下这个** |
+| `INSTALL-beta13.txt` | 安装说明（文字） | 可选 |
+| `SHA256SUMS-beta13.txt` | 校验码 | 一般不用 |
 
-- 主程序**默认不含语音**：装完会打字、不出声；装语音包后设置里「语音朗读」自己亮。
-- 安装包**未签名**：SmartScreen 提示时选「仍要运行」。
-- 卸载只删程序目录，**不动你的记忆与设置**（%APPDATA% 数据零触碰）。
+> 页面里那些「Source code (zip / tar.gz)」**不用管**，那是给程序员看代码的。
 
-> 体验版 · 本地单机桌面工具 · 法律评估中。语音与立绘含 AI 生成内容。不满 18 岁不适用。
-> 本软件没有自动联系第三方的功能；受技术条件与隐私限制，无法替你联系任何人。紧急帮助请拨打 12356 / 120 / 110。
+### 第 3 步 · 双击装好，打开就行
 
-## 0.3.0-beta.10 更新了什么
+```
+双击 exe → 如果弹出「Windows 已保护你的电脑」
+        → 点「更多信息」→「仍要运行」
+        → 一路下一步，装完打开
+```
 
-- **下载入口前置**：本页顶部直接给安装包；Release 设为 latest。
-- **隐私与红线文案重写**：数据只在本地、由你自己管控；联系方式只留 QQ 群；红线改为「技术条件与隐私限制，无法替你联系任何人」。
-- **灵魂文件加构建水印与初级混淆**：挡住随手复制/改包；这不是安全加密，密钥在客户端。
-- **透明 Q 版桌宠 / 游戏自动收起 / 夜间青金**：沿用 beta.9，继续修白边、拖动与展开。
-- **版本号**：`0.3.0-beta.10`。
+> 装的时候会被拦一次，是因为**安装包还没买代码签名证书**（个人项目，一年几千块，还没买）。
+> 这不是病毒提示，但我们不骗你：它确实没有签名，你自己判断要不要装。
 
-**已知问题**：Q 图仍有原图白色描边/靴下白点；无真眨眼/口型；只识别 17 款具名游戏；安装包未签名；灵魂文件是混淆不是安全。
+---
 
-## 反馈
+## 装好之后要做什么
 
-QQ 群 **1002686604**（404号玥玥小窝）· [宣传页](https://magnificent-gaufre-629323.netlify.app/) · [打赏页](https://magnificent-gaufre-629323.netlify.app/support.html)（打赏不解锁任何功能）。
-外围引擎开源（AGPL-3.0）见[开源仓库](https://github.com/zhumo-jiabing/yueyue-companion-yueyuetongxingzhe)；核心人格 / 双脑 / 记忆 / 合规文案闭源专有。更新日志见 [CHANGELOG.md](CHANGELOG.md)。
+1. 第一次打开会让你选年龄段（未满 18 岁不接待，会提示退出）
+2. 进去以后在 **设置 → 模型** 里填一个你自己的 API Key（DeepSeek 或智谱都行，一块钱能用很久）
+3. 想让她出声，再去群里拿语音包（约 5.6 GB，装完就是本地语音，不联网也能说话）
 
-<p align="center"><sub>纸的颜色，不用屏幕的颜色。 · 存在本身就是最大的意义。</sub></p>
+**没有 Key 她也打得开**，只是不会说话——界面、记忆、桌宠都能看。
+
+---
+
+## 她是什么样的
+
+<div align="center">
+
+<img src="assets/r197-main-chat.png" alt="主界面" width="760">
+
+*主界面：左边是她的立绘，右边是聊天。记忆存在你自己电脑里。*
+
+<img src="assets/shot-memory.png" alt="记忆星图" width="760">
+
+*记忆星图：她记住的每件事都是一颗星，点开能看到原话、时间和为什么被记住。*
+
+<img src="assets/shot-pet.png" alt="桌面宠物窗" width="300">
+
+*桌面宠物窗：可以放在桌面角落，陪着你做事。*
+
+</div>
+
+**她能做什么**
+
+- **双脑对话**：思考脑先想，说话嘴再说；两个模型可以自己配（DeepSeek / 智谱 / 任何 OpenAI 兼容端点）
+- **长期记忆**：你说过的事她记得，忘了会说忘了，不会编造
+- **桌面陪看**：你让她看你在玩什么，她会看画面；认不出的会自己上网查一次，查到的写进记忆
+- **本地语音**：装了语音包就能出声，不用联网
+- **小游戏与桌宠**：守夜塔防、桌面宠物窗
+
+**她做不到什么（写清楚，免得你误会）**
+
+- 她不是真人，也不会假装是真人
+- 她**不会**自动联系任何第三方：没有报警、没有通知紧急联系人、没有拨号。出现危机字样时，她只会在对话里给出 12356 / 120 / 110，并把痕迹留在本地
+- 她不能替你做心理诊断，也不能替代专业帮助
+- 安装包未签名，Windows 会拦一次
+
+---
+
+## 常见问题
+
+<details>
+<summary><b>点下载没反应 / 下到一半断了</b></summary>
+
+GitHub 在国内偶尔慢。可以：
+1. 换个时间再试；
+2. 用浏览器自带下载器，别用迅雷那类多线程工具；
+3. 还是不行就进 QQ 群 1002686604 要网盘链接。
+</details>
+
+<details>
+<summary><b>装完打开是白屏 / 打不开</b></summary>
+
+先看是不是被安全软件拦了（360、火绒会拦未签名 exe）。加白名单再试；
+还不行把现象发到 QQ 群 1002686604，附上截图。
+</details>
+
+<details>
+<summary><b>要花钱吗</b></summary>
+
+软件免费，没有付费版，也不会有会员。
+但对话要调模型，模型按 token 收费，你自己填 Key、自己付给模型商（DeepSeek 大概一块钱能用很久）。
+语音包免费，在群里拿。
+</details>
+
+<details>
+<summary><b>我的聊天会被上传吗</b></summary>
+
+你的对话直接发给你自己配的模型商，不经过我们的服务器（我们也没有服务器）。
+记忆、语音、画像都只存在你这台电脑上。
+联网搜索默认是关的，要你自己打开。
+</details>
+
+---
+
+## 相关链接
+
+- **官网 / 介绍页**：[magnificent-gaufre-629323.netlify.app](https://magnificent-gaufre-629323.netlify.app/)
+- **打赏与致谢名单**：[打赏页](https://magnificent-gaufre-629323.netlify.app/support.html)
+- **源码（不含安装包）**：[yueyue-companion-yueyuetongxingzhe](https://github.com/zhumo-jiabing/yueyue-companion-yueyuetongxingzhe)
+- **QQ 群**：1002686604
+
+---
+
+<div align="center">
+
+**她说的话由 AI 生成 · 立绘与图像由 AI 生成**
+
+</div>
