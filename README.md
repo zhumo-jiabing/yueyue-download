@@ -6,7 +6,7 @@
 
 **不是助手，是坐在你旁边的那个人。**
 
-[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-0.3.0--beta.13-E0A63C?style=flat-square)](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
+[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-0.3.0--beta.15-E0A63C?style=flat-square)](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
 [![平台](https://img.shields.io/badge/Windows-10%2F11%20x64-4a4a55?style=flat-square)](#)
 [![价格](https://img.shields.io/badge/%E5%85%8D%E8%B4%B9-%E6%B2%A1%E6%9C%89%E4%BB%98%E8%B4%B9%E7%89%88-7BC47F?style=flat-square)](#)
 
@@ -30,9 +30,9 @@
 
 | 文件名 | 是什么 | 要不要下 |
 |---|---|---|
-| **`Yueyue-Setup-0.3.0-beta.13.exe`**（242 MB） | 安装包本体 | ✅ **下这个** |
-| `INSTALL-beta13.txt` | 安装说明（文字） | 可选 |
-| `SHA256SUMS-beta13.txt` | 校验码 | 一般不用 |
+| **`Yueyue-Setup-0.3.0-beta.15.exe`**（254,483,013 B，约 243 MB） | 安装包本体 | ✅ **下这个** |
+| `INSTALL-beta15.txt` | 安装说明（文字） | 可选 |
+| `SHA256SUMS-beta15.txt` | 校验码 | 一般不用 |
 
 > 页面里那些「Source code (zip / tar.gz)」**不用管**，那是给程序员看代码的。
 
@@ -134,7 +134,7 @@ GitHub 在国内偶尔慢。可以：
 
 - **官网 / 介绍页**：[magnificent-gaufre-629323.netlify.app](https://magnificent-gaufre-629323.netlify.app/)
 - **打赏与致谢名单**：[打赏页](https://magnificent-gaufre-629323.netlify.app/support.html)
-- **源码（不含安装包）**：[yueyue-companion-yueyuetongxingzhe](https://github.com/zhumo-jiabing/yueyue-companion-yueyuetongxingzhe)
+- **项目介绍 / 更新日志 / 开源边界**：[yueyue-companion-promo](https://github.com/zhumo-jiabing/yueyue-companion-promo)
 - **QQ 群**：1002686604
 
 ---
