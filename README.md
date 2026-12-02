@@ -6,7 +6,7 @@
 
 **不是助手，是坐在你旁边的那个人。**
 
-[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-0.3.0--beta.15-E0A63C?style=flat-square)](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
+[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-0.3.0--beta.16-E0A63C?style=flat-square)](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
 [![平台](https://img.shields.io/badge/Windows-10%2F11%20x64-4a4a55?style=flat-square)](#)
 [![价格](https://img.shields.io/badge/%E5%85%8D%E8%B4%B9-%E6%B2%A1%E6%9C%89%E4%BB%98%E8%B4%B9%E7%89%88-7BC47F?style=flat-square)](#)
 
@@ -30,9 +30,9 @@
 
 | 文件名 | 是什么 | 要不要下 |
 |---|---|---|
-| **`Yueyue-Setup-0.3.0-beta.15.exe`**（254,483,013 B，约 243 MB） | 安装包本体 | ✅ **下这个** |
-| `INSTALL-beta15.txt` | 安装说明（文字） | 可选 |
-| `SHA256SUMS-beta15.txt` | 校验码 | 一般不用 |
+| **`Yueyue-Setup-0.3.0-beta.16.exe`**（254,485,843 B，约 242 MB） | 安装包本体 | ✅ **下这个** |
+| `INSTALL-beta16.txt` | 安装说明（文字） | 可选 |
+| `SHA256SUMS-beta16.txt` | 校验码 | 一般不用 |
 
 > 页面里那些「Source code (zip / tar.gz)」**不用管**，那是给程序员看代码的。
 
@@ -56,6 +56,8 @@
 3. 想让她出声，再去群里拿语音包（约 5.6 GB，装完就是本地语音，不联网也能说话）
 
 **没有 Key 她也打得开**，只是不会说话——界面、记忆、桌宠都能看。
+
+> **beta.16 修了什么**：窗口识别现在只比标题（以前整行比对，永远认不出）；陪看前先联网查「这是什么」；认过的窗口记在本机，下次不再联网；宠物窗思考面板、拖动、重复入口和音乐条挡点击一并修好。完整列表见 [Release](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)。
 
 ---
 
@@ -81,7 +83,7 @@
 
 - **双脑对话**：思考脑先想，说话嘴再说；两个模型可以自己配（DeepSeek / 智谱 / 任何 OpenAI 兼容端点）
 - **长期记忆**：你说过的事她记得，忘了会说忘了，不会编造
-- **桌面陪看**：你让她看你在玩什么，她会看画面；认不出的会自己上网查一次，查到的写进记忆
+- **桌面陪看**：点右侧「🎬 陪看」，她会抓几帧画面发给你自己配的视觉模型，先认窗口再反应；认不出的窗口先联网查一次（只发标题和「是什么」），结论缓存在本机 30 天、下次不再联网。设置里的「🪟 读取窗口」只读标题与进程名，本地判断，不上传画面
 - **本地语音**：装了语音包就能出声，不用联网
 - **小游戏与桌宠**：守夜塔防、桌面宠物窗
 
