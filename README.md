@@ -6,7 +6,7 @@
 
 **不是助手，是坐在你旁边的那个人。**
 
-[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-0.3.0--beta.16-E0A63C?style=flat-square)](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
+[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-0.3.0--beta.17-E0A63C?style=flat-square)](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
 [![平台](https://img.shields.io/badge/Windows-10%2F11%20x64-4a4a55?style=flat-square)](#)
 [![价格](https://img.shields.io/badge/%E5%85%8D%E8%B4%B9-%E6%B2%A1%E6%9C%89%E4%BB%98%E8%B4%B9%E7%89%88-7BC47F?style=flat-square)](#)
 
@@ -26,13 +26,15 @@
 
 ### 第 2 步 · 在打开的页面里，找到最下面的 **Assets**，点那个 **`.exe`** 文件
 
-一共三个文件，**只下第一个就够了**：
+一共五个文件，**只下第一个就够了**（最后两个是应用内更新用的，手动装不用管）：
 
 | 文件名 | 是什么 | 要不要下 |
 |---|---|---|
-| **`Yueyue-Setup-0.3.0-beta.16.exe`**（254,485,843 B，约 242 MB） | 安装包本体 | ✅ **下这个** |
-| `INSTALL-beta16.txt` | 安装说明（文字） | 可选 |
-| `SHA256SUMS-beta16.txt` | 校验码 | 一般不用 |
+| **`Yueyue-Setup-0.3.0-beta.17.exe`**（254,969,419 B，约 243 MB） | 安装包本体 | ✅ **下这个** |
+| `INSTALL-beta17.txt` | 安装说明（文字） | 可选 |
+| `SHA256SUMS-beta17.txt` | 校验码 | 一般不用 |
+| `latest.yml` | 应用内更新的版本清单 | 不用（自动更新用） |
+| `Yueyue-Setup-0.3.0-beta.17.exe.blockmap` | 应用内更新的差分索引 | 不用（自动更新用） |
 
 > 页面里那些「Source code (zip / tar.gz)」**不用管**，那是给程序员看代码的。
 
@@ -57,7 +59,11 @@
 
 **没有 Key 她也打得开**，只是不会说话——界面、记忆、桌宠都能看。
 
-> **beta.16 修了什么**：窗口识别现在只比标题（以前整行比对，永远认不出）；陪看前先联网查「这是什么」；认过的窗口记在本机，下次不再联网；宠物窗思考面板、拖动、重复入口和音乐条挡点击一并修好。完整列表见 [Release](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)。
+> **应用内更新**：从 beta.17 起，启动 12 秒后会自动检查一次新版本，也可以从「小世界 → 检查更新」手动点。只提示，不自动下载、不自动重启；下载与「重启并更新」都由你点。
+
+> **beta.17 改了什么**：应用内自动更新（只提示，下载和重启都由你自己点）；「指定观察窗口」列表不再压扁、点一下就等于选中；宠物窗长期陪看的文字会同步到大对话框；自动检查更新失败不再弹提示。beta.16 的窗口识别、陪看、本机缓存等改动也都在。完整列表见 [Release](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)。
+>
+> **从 beta.16 升上来**：这一版还要手动装一次（覆盖安装，聊天与记忆不删）；从 beta.17 起才会在应用内提示新版本。
 
 ---
 
