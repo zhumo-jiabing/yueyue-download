@@ -6,7 +6,7 @@
 
 **不是助手，是坐在你旁边的那个人。**
 
-[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-0.3.0--beta.17-E0A63C?style=flat-square)](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
+[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-0.3.0--beta.19-E0A63C?style=flat-square)](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)
 [![平台](https://img.shields.io/badge/Windows-10%2F11%20x64-4a4a55?style=flat-square)](#)
 [![价格](https://img.shields.io/badge/%E5%85%8D%E8%B4%B9-%E6%B2%A1%E6%9C%89%E4%BB%98%E8%B4%B9%E7%89%88-7BC47F?style=flat-square)](#)
 
@@ -30,11 +30,11 @@
 
 | 文件名 | 是什么 | 要不要下 |
 |---|---|---|
-| **`Yueyue-Setup-0.3.0-beta.17.exe`**（254,969,419 B，约 243 MB） | 安装包本体 | ✅ **下这个** |
-| `INSTALL-beta17.txt` | 安装说明（文字） | 可选 |
-| `SHA256SUMS-beta17.txt` | 校验码 | 一般不用 |
+| **`Yueyue-Setup-0.3.0-beta.19.exe`**（254,971,393 B，约 243 MB） | 安装包本体 | ✅ **下这个** |
+| `INSTALL-beta19.txt` | 安装说明（文字） | 可选 |
+| `SHA256SUMS-beta19.txt` | 校验码 | 一般不用 |
 | `latest.yml` | 应用内更新的版本清单 | 不用（自动更新用） |
-| `Yueyue-Setup-0.3.0-beta.17.exe.blockmap` | 应用内更新的差分索引 | 不用（自动更新用） |
+| `Yueyue-Setup-0.3.0-beta.19.exe.blockmap` | 应用内更新的差分索引 | 不用（自动更新用） |
 
 > 页面里那些「Source code (zip / tar.gz)」**不用管**，那是给程序员看代码的。
 
@@ -61,9 +61,9 @@
 
 > **应用内更新**：从 beta.17 起，启动 12 秒后会自动检查一次新版本，也可以从「小世界 → 检查更新」手动点。只提示，不自动下载、不自动重启；下载与「重启并更新」都由你点。
 
-> **beta.17 改了什么**：应用内自动更新（只提示，下载和重启都由你自己点）；「指定观察窗口」列表不再压扁、点一下就等于选中；宠物窗长期陪看的文字会同步到大对话框；自动检查更新失败不再弹提示。beta.16 的窗口识别、陪看、本机缓存等改动也都在。完整列表见 [Release](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)。
+> **beta.19 改了什么**：记忆不再当判决——她记得的只是「版本」，你这次说的优先；你说「不是这样 / 我改主意了 / 那是以前」，她会先接住，不反驳、不说「你明明 / 你之前不是说」。安全卡改为先接住、再轻轻留门：停留约 3 秒，再用 15 秒缓慢变透明，可随时关掉或复制热线。更新完成后，`%LOCALAPPDATA%\yueyueapp-updater` 里的旧安装包会在下次启动自动清理。beta.18 的主窗气泡同步、应用内更新、指定观察窗口等改动也都在。完整列表见 [Release](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)。
 >
-> **从 beta.16 升上来**：这一版还要手动装一次（覆盖安装，聊天与记忆不删）；从 beta.17 起才会在应用内提示新版本。
+> **从 beta.18 升上来**：应用内会提示 0.3.0-beta.19，点下载、点「重启并更新」即可；也可以手动覆盖装。更早版本建议手动覆盖装一次，聊天与记忆不删。
 
 ---
 
@@ -136,13 +136,19 @@ GitHub 在国内偶尔慢。可以：
 联网搜索默认是关的，要你自己打开。
 </details>
 
+<details>
+<summary><b>更新完安装包还在？</b></summary>
+
+0.3.0-beta.19 起会在下一次启动自动清理 `%LOCALAPPDATA%\yueyueapp-updater` 里的旧安装包；如果还看到，重启一次即可。
+</details>
+
 ---
 
 ## 相关链接
 
-- **官网 / 介绍页**：[magnificent-gaufre-629323.netlify.app](https://magnificent-gaufre-629323.netlify.app/)
-- **打赏与致谢名单**：[打赏页](https://magnificent-gaufre-629323.netlify.app/support.html)
-- **项目介绍 / 更新日志 / 开源边界**：[yueyue-companion-promo](https://github.com/zhumo-jiabing/yueyue-companion-promo)
+- **官网 / 介绍页**：[www.zadilamyyueyue.com](https://www.zadilamyyueyue.com/)
+- **打赏与致谢名单**：[打赏页](https://www.zadilamyyueyue.com/support.html)
+- **项目介绍 / 更新日志 / 开源边界**：[yueyue-promo-v2](https://github.com/zhumo-jiabing/yueyue-promo-v2)
 - **QQ 群**：1002686604
 
 ---
